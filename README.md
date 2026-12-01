@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+![Alt Text](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGlxZTg2M2xnM28yYm41eDJ3ZXBna3FzdTV4aWlseTFueGkwbGxtaiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d5Vx38z6OWSQKabFXR/giphy.gif)
 <!--
 **kazoookidd/kazoookidd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
